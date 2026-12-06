@@ -151,13 +151,13 @@ FOODIE is aimed to be a KISS-pure-Fortran library for integrating Ordinary Diffe
         + [ ] CoArray Fortran (CAF) based codes for Partitioned Global Address Space (PGAS) programming model;
         + [ ] MPI based code on distributed memory clusters;
         + [ ] GPGPU/accelerators device enabled codes;
-+ [x] [Tests-Driven](https://github.com/szaghi/FOODIE/wiki/Examples) Developed ([TDD](https://en.wikipedia.org/wiki/Test-driven_development)):
++ [x] [Tests-Driven](https://szaghi.github.io/FOODIE/guide/testing) Developed ([TDD](https://en.wikipedia.org/wiki/Test-driven_development)):
 + [x] well documented:
     + [x] clear documentation of schemes implementations, e.g. see [Adams-Bashforth API documentation](https://szaghi.github.io/FOODIE/api/src/lib/foodie_integrator_adams_bashforth);
     + [x] complete [API](https://szaghi.github.io/FOODIE/api/) reference;
-    + [x] comprehensive [wiki](https://github.com/szaghi/FOODIE/wiki):
+    + [x] comprehensive [guide](https://szaghi.github.io/FOODIE/guide/):
 + [x] collaborative developed on [GitHub](https://github.com/szaghi/FOODIE);
-+ [x] [FOSS licensed](https://github.com/szaghi/FOODIE/wiki/Copyrights);
++ [x] [FOSS licensed](https://szaghi.github.io/FOODIE/guide/#copyrights);
 
 Any feature request is welcome.
 
@@ -220,7 +220,7 @@ FOODIE is an open source project, it is distributed under a multi-licensing syst
 
 Anyone is interest to use, to develop or to contribute to FOODIE is welcome, feel free to select the license that best matches your soul!
 
-More details can be found on [wiki](https://github.com/szaghi/FOODIE/wiki/Copyrights).
+More details can be found in the [guide](https://szaghi.github.io/FOODIE/guide/#copyrights).
 
 Go to [Top](#top)
 
